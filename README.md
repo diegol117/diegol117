@@ -20,7 +20,7 @@ I am a professional mathematician and university professor at the University of 
 
 ### 📚 Featured Projects
 - **[Estructuras Discretas](https://diegol117.github.io/elementos-discretos/):** A comprehensive academic repository for logic, sets, and relations.
-
+- **[Álgebra Lineal y Sucesiones](https://diegol117.github.io/algebra-lineal/):** An academic repository covering matrices, vector spaces, linear transformations, and series analysis, including a 50-question practice bank.
 ---
 
 ### 📫 Let's Connect
