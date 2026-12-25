@@ -1,4 +1,4 @@
-[![CiteBadge for diegol117](./assets/citebadgea.svg)](https://orcid.org/0009-0003-5912-0066)
+[![CiteBadge for diegol117](./assets/citebadge_b.svg)](https://orcid.org/0009-0003-5912-0066)
 
 [ORCID](https://orcid.org/0009-0003-5912-0066) · [OpenAlex](https://openalex.org/A5122949265) · [Google Scholar](https://scholar.google.co.ve/citations?hl=es&user=8VQK9UcAAAAJ)
 
