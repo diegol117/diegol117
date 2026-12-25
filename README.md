@@ -1,3 +1,5 @@
+![](https://komarev.com/ghpvc/?username=diegol117&color=38bdf8&style=for-the-badge&label=PROFILE+VIEWS)
+
 # Hi there! I'm Diego Linares 👋 [![diegol117 on GitRanks: gitranks Pro](https://gitranks.com/badge/user/diegol117/tier.svg?scope=country)](https://gitranks.com/profile/diegol117/country)
 
 **Applied Mathematician | University Professor | Python Engineer**
