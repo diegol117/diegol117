@@ -1,3 +1,7 @@
+[![CiteBadge for username](./assets/citebadge.svg)](https://orcid.org/0000-0000-0000-0000)
+
+[ORCID](https://orcid.org/0000-0000-0000-0000)
+
 # Hi there! I'm Diego Linares 👋 [![diegol117 on GitRanks: gitranks Pro](https://gitranks.com/badge/user/diegol117/tier.svg?scope=country)](https://gitranks.com/profile/diegol117/country)
 
 **Applied Mathematician | University Professor | Python Engineer**
