@@ -1,4 +1,6 @@
+[![CiteBadge for diegol117](./assets/citebadge.svg)](https://orcid.org/0009-0003-5912-0066)
 
+[ORCID](https://orcid.org/0009-0003-5912-0066) · [OpenAlex](https://openalex.org/A5122949265) · [Google Scholar](https://scholar.google.co.ve/citations?hl=es&user=8VQK9UcAAAAJ)
 
 # Hi there! I'm Diego Linares 👋 [![diegol117 on GitRanks: gitranks Pro](https://gitranks.com/badge/user/diegol117/tier.svg?scope=country)](https://gitranks.com/profile/diegol117/country)
 
