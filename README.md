@@ -30,7 +30,7 @@ I am a professional mathematician and university professor at the University of 
 - **Personal Portfolio:** [diegol117.github.io](https://diegol117.github.io/)
 
 ---
-[![CiteBadge for diegol117](./assets/citebadge.svg)](https://orcid.org/0009-0003-5912-0066)
+[![CiteBadge for diegol117](./assets/citebadge_b.svg)](https://orcid.org/0009-0003-5912-0066)
 
 [![ORCID](https://img.shields.io/badge/-ORCID-a6ce39?style=flat-square)](https://orcid.org/0009-0003-5912-0066) [![OpenAlex·A5122949265](https://img.shields.io/badge/-OpenAlex%C2%B7A5122949265-0284c7?style=flat-square)](https://openalex.org/A5122949265) [![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-4285f4?style=flat-square)](https://scholar.google.co.ve/citations?hl=es&user=8VQK9UcAAAAJ)
 
