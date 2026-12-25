@@ -1,9 +1,8 @@
 <p align="center">
   <a href="https://gitranks.com/profile/diegol117/country">
-    <img src="https://gitranks.com/badge/user/diegol117/tier.svg?scope=country" alt="diegol117 on GitRanks: gitranks Pro" />
+    <img src="https://gitranks.com/badge/user/diegol117/tier.svg?scope=country" height="44" alt="diegol117 on GitRanks: gitranks Pro" />
   </a>
 </p>
-
 # Hi there! I'm Diego Linares 👋
 
 **Applied Mathematician | University Professor | Python Engineer**
